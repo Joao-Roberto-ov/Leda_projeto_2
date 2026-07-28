@@ -1,10 +1,10 @@
-public class Jogador {
+public class jogador {
     private String id;
     private String nick;
     private int level;
     private boolean isVip;
 
-    public Jogador(String id, String nick, int level, boolean isVip) {
+    public jogador(String id, String nick, int level, boolean isVip) {
         this.id = id;
         this.nick = nick;
         this.level = level;
