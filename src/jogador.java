@@ -11,7 +11,6 @@ public class jogador {
         this.isVip = isVip;
     }
 
-    // Getters e Setters
     public String getId() { return id; }
     public String getNick() { return nick; }
     public int getLevel() { return level; }
